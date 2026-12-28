@@ -8,7 +8,7 @@
 </div>
 <p>
     <a href='https://cvpr.thecvf.com/'><img src='https://img.shields.io/badge/CVPR-2025-blue.svg' alt='CVPR 2025'></a>
-    <a href='https://arxiv.org/abs/2503.16113'><img src='https://img.shields.io/badge/arXiv-2503.16113-b31b1b.svg' alt='arXiv 2025'></a>
+    <a href='https://arxiv.org/abs/2503.18476'><img src='https://img.shields.io/badge/arXiv-2503.18476-b31b1b.svg' alt='arXiv 2025'></a>
     <a href='LICENSE'><img src='https://img.shields.io/badge/License-Apache%202.0-green.svg' alt='Apache 2.0'></a>
 </p>
 
